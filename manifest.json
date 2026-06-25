@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Walmart Queue Insights",
+  "version": "1.0.0",
+  "description": "Shows which products you're in line for at Walmart and your (non-guaranteed) chance to buy them.",
+  "content_scripts": [
+    {
+      "matches": ["*://*.walmart.com/*"],
+      "js": ["interceptor.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["*://*.walmart.com/*"],
+      "js": ["content.js"],
+      "css": ["overlay.css"],
+      "run_at": "document_start"
+    }
+  ]
+}

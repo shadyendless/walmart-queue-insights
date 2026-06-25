@@ -20,15 +20,39 @@ your ticket number, an estimated turn time, and Walmart's likelihood hint.
 This split is necessary because content scripts cannot read network response
 bodies directly — the main-world hook can.
 
-## Load it
+## Install it
 
-1. Open `chrome://extensions`.
-2. Toggle **Developer mode** (top right).
-3. Click **Load unpacked** and select this folder.
-4. Visit walmart.com and join a queue — the panel appears bottom-right when the
-   `validateTickets` call fires. **Drag the header** to move it out from behind
-   the queue sidebar (its position is remembered), and click the **–/+** button
-   to minimize/expand.
+### 1. Download the extension
+
+**Option A — Download the ZIP (no tools needed)**
+
+1. Go to <https://github.com/shadyendless/walmart-queue-insights>.
+2. Click the green **Code** button → **Download ZIP**.
+3. Unzip it somewhere you'll keep it (the folder must stay put — Chrome loads it
+   from this location every time).
+
+**Option B — Clone with Git**
+
+```bash
+git clone https://github.com/shadyendless/walmart-queue-insights.git
+```
+
+### 2. Load it into Chrome
+
+1. Open `chrome://extensions` in Chrome (or any Chromium browser — Edge, Brave,
+   Arc, etc.).
+2. Toggle **Developer mode** on (top-right corner).
+3. Click **Load unpacked** and select the `walmart-queue-insights` folder you
+   downloaded or cloned.
+4. The extension is now installed. To update later, pull/redownload the files
+   and click the **↻ reload** icon on the extension's card.
+
+### 3. Use it
+
+Visit walmart.com and join a queue — the panel appears bottom-right when the
+`validateTickets` call fires. **Drag the header** to move it out from behind the
+queue sidebar (its position is remembered), and click the **–/+** button to
+minimize/expand.
 
 ## Data fields used
 

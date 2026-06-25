@@ -3,6 +3,9 @@
   "name": "Walmart Queue Insights",
   "version": "1.0.0",
   "description": "Shows which products you're in line for at Walmart and your (non-guaranteed) chance to buy them.",
+  "author": "Jacob F",
+  "homepage_url": "https://github.com/shadyendless/walmart-queue-insights",
+  "minimum_chrome_version": "111",
   "content_scripts": [
     {
       "matches": ["*://*.walmart.com/*"],
